@@ -141,6 +141,11 @@ void bubblesort(LL *l, int ascending)
             p = p->next;
       }
 
+      if (count <= 1)
+      {
+            return;
+      }
+
       for (i = 0; i < count - 1; i++)
       {
             p = l->start;
